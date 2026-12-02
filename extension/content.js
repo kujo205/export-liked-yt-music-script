@@ -21,7 +21,7 @@
   function getSapisid() {
     const sapisid = readCookie('SAPISID') || readCookie('__Secure-3PAPISID');
     if (!sapisid) {
-      throw new ExportError('You are not logged in. Sign in to music.youtube.com and try again.');
+      throw new ExportError(chrome.i18n.getMessage('errNotLoggedIn'));
     }
     return sapisid;
   }
@@ -76,7 +76,7 @@
         credentials: 'include'
       });
     } catch (error) {
-      throw new ExportError(`Network error while contacting YouTube Music: ${error.message}`);
+      throw new ExportError(chrome.i18n.getMessage('errNetwork', error.message));
     }
   }
 
@@ -87,18 +87,16 @@
     console.error('[Export Liked Music] API error', response.status, body);
 
     if (response.status === 401 || response.status === 403) {
-      throw new ExportError(
-        `YouTube Music rejected the request (${response.status}). Reload the tab and make sure you are logged in.`
-      );
+      throw new ExportError(chrome.i18n.getMessage('errRejected', String(response.status)));
     }
-    throw new ExportError(`YouTube Music API error ${response.status}: ${body}`);
+    throw new ExportError(chrome.i18n.getMessage('errApi', [String(response.status), body]));
   }
 
   async function parseJson(response) {
     try {
       return await response.json();
     } catch {
-      throw new ExportError('YouTube Music returned a response that is not valid JSON.');
+      throw new ExportError(chrome.i18n.getMessage('errInvalidJson'));
     }
   }
 
@@ -110,17 +108,12 @@
   function extractPlaylistId(data) {
     if (!data.playlistId) {
       if (requiresChannelCreation(data)) {
-        throw new ExportError(
-          'This Google account has no YouTube channel, which public playlists require. ' +
-            'Create one at youtube.com (profile picture → Create a channel), then try again.'
-        );
+        throw new ExportError(chrome.i18n.getMessage('errNoChannel'));
       }
       console.error('[Export Liked Music] No playlistId in response', data);
       const apiMessage = data.error?.message;
       throw new ExportError(
-        apiMessage
-          ? `YouTube Music did not create the playlist: ${apiMessage}`
-          : 'YouTube Music did not return a playlist ID.'
+        apiMessage ? chrome.i18n.getMessage('errApiMessage', apiMessage) : chrome.i18n.getMessage('errNoPlaylist')
       );
     }
     return data.playlistId;
@@ -166,7 +159,7 @@
   function toUserMessage(error) {
     if (error instanceof ExportError) return error.message;
     console.error('[Export Liked Music] Unexpected error', error);
-    return `Unexpected error: ${error.message}`;
+    return chrome.i18n.getMessage('errUnexpected', error.message);
   }
 
   chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {

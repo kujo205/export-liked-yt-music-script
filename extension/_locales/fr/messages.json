@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "Partagez vos titres likés de YouTube Music avec votre partenaire, vos amis ou votre famille. Un clic, un lien de playlist publique."
+  },
+  "popupTitle": {
+    "message": "Exporter Liked Music"
+  },
+  "popupSubtitle": {
+    "message": "Partagez vos titres likés en playlist publique"
+  },
+  "createPlaylist": {
+    "message": "Créer la playlist"
+  },
+  "creating": {
+    "message": "Création de la playlist..."
+  },
+  "recentExports": {
+    "message": "Exports récents"
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "copied": {
+    "message": "Copié !"
+  },
+  "failed": {
+    "message": "Échec"
+  },
+  "successCopied": {
+    "message": "✓ Playlist créée ! Lien copié. Redirection..."
+  },
+  "successNotCopied": {
+    "message": "✓ Playlist créée ! (Impossible de copier le lien.) Redirection..."
+  },
+  "errNoTab": {
+    "message": "Ouvrez d’abord music.youtube.com dans un onglet et connectez-vous."
+  },
+  "errAttach": {
+    "message": "Impossible de se connecter à l’onglet YouTube Music ($P1$). Essayez de recharger l’onglet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "Impossible de communiquer avec l’onglet YouTube Music ($P1$). Essayez de recharger l’onglet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "L’onglet YouTube Music n’a renvoyé aucun résultat."
+  },
+  "errNotLoggedIn": {
+    "message": "Vous n’êtes pas connecté. Connectez-vous à music.youtube.com et réessayez."
+  },
+  "errNetwork": {
+    "message": "Erreur réseau lors de la connexion à YouTube Music : $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music a rejeté la requête ($P1$). Rechargez l’onglet et vérifiez que vous êtes connecté.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "Erreur de l’API YouTube Music $P1$ : $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music a renvoyé une réponse qui n’est pas du JSON valide."
+  },
+  "errNoChannel": {
+    "message": "Ce compte Google n’a pas de chaîne YouTube, requise pour les playlists publiques. Créez-en une sur youtube.com (photo de profil → Créer une chaîne), puis réessayez."
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music n’a pas renvoyé d’identifiant de playlist."
+  },
+  "errApiMessage": {
+    "message": "YouTube Music n’a pas créé la playlist : $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "Erreur inattendue : $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "La requête a échoué."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "Teile deine YouTube-Music-Likes mit Partner, Freunden oder Familie. Ein Klick erstellt einen Link zur öffentlichen Playlist."
+  },
+  "popupTitle": {
+    "message": "Liked Music exportieren"
+  },
+  "popupSubtitle": {
+    "message": "Teile deine Likes als öffentliche Playlist"
+  },
+  "createPlaylist": {
+    "message": "Playlist erstellen"
+  },
+  "creating": {
+    "message": "Playlist wird erstellt..."
+  },
+  "recentExports": {
+    "message": "Letzte Exporte"
+  },
+  "open": {
+    "message": "Öffnen"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "copied": {
+    "message": "Kopiert!"
+  },
+  "failed": {
+    "message": "Fehler"
+  },
+  "successCopied": {
+    "message": "✓ Playlist erstellt! Link kopiert. Weiterleitung..."
+  },
+  "successNotCopied": {
+    "message": "✓ Playlist erstellt! (Link konnte nicht kopiert werden.) Weiterleitung..."
+  },
+  "errNoTab": {
+    "message": "Öffne zuerst music.youtube.com in einem Tab und melde dich an."
+  },
+  "errAttach": {
+    "message": "Verbindung zum YouTube-Music-Tab fehlgeschlagen ($P1$). Lade den Tab neu.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "Kommunikation mit dem YouTube-Music-Tab fehlgeschlagen ($P1$). Lade den Tab neu.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "Der YouTube-Music-Tab hat kein Ergebnis geliefert."
+  },
+  "errNotLoggedIn": {
+    "message": "Du bist nicht angemeldet. Melde dich auf music.youtube.com an und versuche es erneut."
+  },
+  "errNetwork": {
+    "message": "Netzwerkfehler bei der Verbindung zu YouTube Music: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music hat die Anfrage abgelehnt ($P1$). Lade den Tab neu und stelle sicher, dass du angemeldet bist.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "YouTube-Music-API-Fehler $P1$: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music hat eine Antwort geliefert, die kein gültiges JSON ist."
+  },
+  "errNoChannel": {
+    "message": "Dieses Google-Konto hat keinen YouTube-Kanal, der für öffentliche Playlists nötig ist. Erstelle einen auf youtube.com (Profilbild → Kanal erstellen) und versuche es erneut."
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music hat keine Playlist-ID zurückgegeben."
+  },
+  "errApiMessage": {
+    "message": "YouTube Music hat die Playlist nicht erstellt: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "Unerwarteter Fehler: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "Anfrage fehlgeschlagen."
+  }
+}

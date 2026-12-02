@@ -121,8 +121,12 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      max-height: 210px;
+      max-height: 240px;
       overflow-y: auto;
+    }
+    #status a {
+      color: inherit;
+      text-decoration: underline;
     }
     #historyList li {
       display: flex;
@@ -172,14 +176,14 @@
   <header>
     <img src="icons/icon128.png" alt="">
     <div>
-      <h1>Export Liked Music</h1>
-      <p>Share your likes as a public playlist</p>
+      <h1 data-i18n="popupTitle"></h1>
+      <p data-i18n="popupSubtitle"></p>
     </div>
   </header>
-  <button id="exportBtn">Create playlist</button>
+  <button id="exportBtn" data-i18n="createPlaylist"></button>
   <div id="status"></div>
   <section id="history" hidden>
-    <h2>Recent exports</h2>
+    <h2 data-i18n="recentExports"></h2>
     <ul id="historyList"></ul>
   </section>
   <script src="history.js"></script>

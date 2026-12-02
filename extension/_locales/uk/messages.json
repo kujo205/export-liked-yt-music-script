@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "Діліться вподобаними піснями YouTube Music з партнером, друзями чи родиною. Один клік — і публічний плейлист."
+  },
+  "popupTitle": {
+    "message": "Експорт Liked Music"
+  },
+  "popupSubtitle": {
+    "message": "Поділіться вподобаннями як публічним плейлистом"
+  },
+  "createPlaylist": {
+    "message": "Створити плейлист"
+  },
+  "creating": {
+    "message": "Створення плейлиста..."
+  },
+  "recentExports": {
+    "message": "Недавні експорти"
+  },
+  "open": {
+    "message": "Відкрити"
+  },
+  "copy": {
+    "message": "Копіювати"
+  },
+  "copied": {
+    "message": "Скопійовано!"
+  },
+  "failed": {
+    "message": "Помилка"
+  },
+  "successCopied": {
+    "message": "✓ Плейлист створено! Посилання скопійовано. Перенаправлення..."
+  },
+  "successNotCopied": {
+    "message": "✓ Плейлист створено! (Не вдалося скопіювати посилання.) Перенаправлення..."
+  },
+  "errNoTab": {
+    "message": "Спершу відкрийте music.youtube.com у вкладці та увійдіть в обліковий запис."
+  },
+  "errAttach": {
+    "message": "Не вдалося підключитися до вкладки YouTube Music ($P1$). Спробуйте перезавантажити вкладку.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "Не вдалося зв’язатися з вкладкою YouTube Music ($P1$). Спробуйте перезавантажити вкладку.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "Вкладка YouTube Music не повернула результат."
+  },
+  "errNotLoggedIn": {
+    "message": "Ви не увійшли в обліковий запис. Увійдіть на music.youtube.com і спробуйте знову."
+  },
+  "errNetwork": {
+    "message": "Помилка мережі під час звернення до YouTube Music: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music відхилив запит ($P1$). Перезавантажте вкладку та переконайтеся, що ви увійшли в обліковий запис.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "Помилка API YouTube Music $P1$: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music повернув відповідь, що не є коректним JSON."
+  },
+  "errNoChannel": {
+    "message": "У цього облікового запису Google немає каналу YouTube, який потрібен для публічних плейлистів. Створіть його на youtube.com (фото профілю → Створити канал) і спробуйте знову."
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music не повернув ідентифікатор плейлиста."
+  },
+  "errApiMessage": {
+    "message": "YouTube Music не створив плейлист: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "Непередбачена помилка: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "Не вдалося виконати запит."
+  }
+}

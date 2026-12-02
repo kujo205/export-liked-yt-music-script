@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "Share your YouTube Music likes with your partner, friends or family. One click makes a public playlist link."
+  },
+  "popupTitle": {
+    "message": "Export Liked Music"
+  },
+  "popupSubtitle": {
+    "message": "Share your likes as a public playlist"
+  },
+  "createPlaylist": {
+    "message": "Create playlist"
+  },
+  "creating": {
+    "message": "Creating playlist..."
+  },
+  "recentExports": {
+    "message": "Recent exports"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied!"
+  },
+  "failed": {
+    "message": "Failed"
+  },
+  "successCopied": {
+    "message": "✓ Playlist created! Link copied. Redirecting..."
+  },
+  "successNotCopied": {
+    "message": "✓ Playlist created! (Could not copy the link.) Redirecting..."
+  },
+  "errNoTab": {
+    "message": "Open music.youtube.com in a tab and log in first."
+  },
+  "errAttach": {
+    "message": "Could not attach to the YouTube Music tab ($P1$). Try reloading the tab.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "Could not talk to the YouTube Music tab ($P1$). Try reloading the tab.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "The YouTube Music tab returned no result."
+  },
+  "errNotLoggedIn": {
+    "message": "You are not logged in. Sign in to music.youtube.com and try again."
+  },
+  "errNetwork": {
+    "message": "Network error while contacting YouTube Music: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music rejected the request ($P1$). Reload the tab and make sure you are logged in.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "YouTube Music API error $P1$: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music returned a response that is not valid JSON."
+  },
+  "errNoChannel": {
+    "message": "This Google account has no YouTube channel, which public playlists require. Create one at youtube.com (profile picture → Create a channel), then try again."
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music did not return a playlist ID."
+  },
+  "errApiMessage": {
+    "message": "YouTube Music did not create the playlist: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "Unexpected error: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "Request failed."
+  }
+}

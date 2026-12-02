@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "YouTube Music の高評価曲をパートナーや友だち、家族と共有。ワンクリックで公開プレイリストのリンクを作成します。"
+  },
+  "popupTitle": {
+    "message": "高評価曲をエクスポート"
+  },
+  "popupSubtitle": {
+    "message": "高評価曲を公開プレイリストとして共有"
+  },
+  "createPlaylist": {
+    "message": "プレイリストを作成"
+  },
+  "creating": {
+    "message": "プレイリストを作成中..."
+  },
+  "recentExports": {
+    "message": "最近のエクスポート"
+  },
+  "open": {
+    "message": "開く"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "failed": {
+    "message": "失敗"
+  },
+  "successCopied": {
+    "message": "✓ プレイリストを作成しました。リンクをコピーしました。移動します..."
+  },
+  "successNotCopied": {
+    "message": "✓ プレイリストを作成しました。(リンクをコピーできませんでした。) 移動します..."
+  },
+  "errNoTab": {
+    "message": "まずタブで music.youtube.com を開き、ログインしてください。"
+  },
+  "errAttach": {
+    "message": "YouTube Music のタブに接続できませんでした ($P1$)。タブを再読み込みしてください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "YouTube Music のタブと通信できませんでした ($P1$)。タブを再読み込みしてください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "YouTube Music のタブから結果が返されませんでした。"
+  },
+  "errNotLoggedIn": {
+    "message": "ログインしていません。music.youtube.com にログインして、もう一度お試しください。"
+  },
+  "errNetwork": {
+    "message": "YouTube Music への接続中にネットワークエラーが発生しました: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music がリクエストを拒否しました ($P1$)。タブを再読み込みして、ログインしていることを確認してください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "YouTube Music API エラー $P1$: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music から無効な JSON が返されました。"
+  },
+  "errNoChannel": {
+    "message": "この Google アカウントには YouTube チャンネルがありません。公開プレイリストの作成にはチャンネルが必要です。youtube.com でプロフィール写真 → チャンネルを作成 の順に進んで作成し、もう一度お試しください。"
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music からプレイリスト ID が返されませんでした。"
+  },
+  "errApiMessage": {
+    "message": "YouTube Music がプレイリストを作成できませんでした: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "予期しないエラー: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "リクエストに失敗しました。"
+  }
+}

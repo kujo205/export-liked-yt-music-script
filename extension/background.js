@@ -5,7 +5,7 @@ async function findMusicTab() {
   const tabs = await chrome.tabs.query({ url: MUSIC_URL_PATTERN });
   const tab = tabs.find(t => t.active) ?? tabs[0];
   if (!tab) {
-    throw new Error('Open music.youtube.com in a tab and log in first.');
+    throw new Error(chrome.i18n.getMessage('errNoTab'));
   }
   return tab;
 }
@@ -15,7 +15,7 @@ async function injectContentScript(tabId) {
   try {
     await chrome.scripting.executeScript({ target: { tabId }, files: ['content.js'] });
   } catch (error) {
-    throw new Error(`Could not attach to the YouTube Music tab (${error.message}). Try reloading the tab.`);
+    throw new Error(chrome.i18n.getMessage('errAttach', error.message));
   }
 }
 
@@ -27,7 +27,7 @@ async function sendToTab(tabId, message) {
     try {
       return await chrome.tabs.sendMessage(tabId, message);
     } catch (error) {
-      throw new Error(`Could not talk to the YouTube Music tab (${error.message}). Try reloading the tab.`);
+      throw new Error(chrome.i18n.getMessage('errTalk', error.message));
     }
   }
 }
@@ -37,7 +37,7 @@ async function relayToMusicTab(message) {
   const response = await sendToTab(tab.id, message);
 
   if (!response?.success) {
-    throw new Error(response?.error || 'The YouTube Music tab returned no result.');
+    throw new Error(response?.error || chrome.i18n.getMessage('errNoResult'));
   }
   return response;
 }

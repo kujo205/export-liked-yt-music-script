@@ -6,14 +6,29 @@ const statusDiv = document.getElementById('status');
 const historySection = document.getElementById('history');
 const historyList = document.getElementById('historyList');
 
+const MUSIC_SITE = 'music.youtube.com';
+
+// Turns every mention of the YouTube Music host into a link that opens in a new tab.
+function linkifyMusicSite(message) {
+  return message.split(MUSIC_SITE).flatMap((part, i) => {
+    if (i === 0) return [part];
+    const link = document.createElement('a');
+    link.href = `https://${MUSIC_SITE}`;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = MUSIC_SITE;
+    return [link, part];
+  });
+}
+
 function showStatus(message, type) {
-  statusDiv.textContent = message;
+  statusDiv.replaceChildren(...linkifyMusicSite(message));
   statusDiv.className = type;
 }
 
 function showLoading() {
   exportBtn.disabled = true;
-  showStatus('Creating playlist...', 'loading');
+  showStatus(chrome.i18n.getMessage('creating'), 'loading');
 }
 
 function showError(message) {
@@ -52,8 +67,8 @@ async function showSuccess(playlistUrl) {
   const copied = await copyToClipboard(playlistUrl);
   showStatus(
     copied
-      ? '✓ Playlist created! Link copied. Redirecting...'
-      : '✓ Playlist created! (Could not copy the link.) Redirecting...',
+      ? chrome.i18n.getMessage('successCopied')
+      : chrome.i18n.getMessage('successNotCopied'),
     'success'
   );
   openPlaylistAndClose(playlistUrl);
@@ -62,7 +77,7 @@ async function showSuccess(playlistUrl) {
 async function sendToBackground(message) {
   const response = await chrome.runtime.sendMessage(message);
   if (!response?.success) {
-    throw new Error(response?.error || 'Request failed.');
+    throw new Error(response?.error || chrome.i18n.getMessage('errRequestFailed'));
   }
   return response;
 }
@@ -104,8 +119,8 @@ function createActionButton(label, onClick) {
 async function handleCopyClick(event, entry) {
   const button = event.currentTarget;
   const copied = await copyToClipboard(entry.url);
-  button.textContent = copied ? 'Copied!' : 'Failed';
-  setTimeout(() => (button.textContent = 'Copy'), COPIED_LABEL_MS);
+  button.textContent = chrome.i18n.getMessage(copied ? 'copied' : 'failed');
+  setTimeout(() => (button.textContent = chrome.i18n.getMessage('copy')), COPIED_LABEL_MS);
 }
 
 function createHistoryItem(entry) {
@@ -124,8 +139,8 @@ function createHistoryItem(entry) {
   const actions = document.createElement('div');
   actions.className = 'actions';
   actions.append(
-    createActionButton('Open', () => chrome.tabs.create({ url: entry.url })),
-    createActionButton('Copy', event => handleCopyClick(event, entry))
+    createActionButton(chrome.i18n.getMessage('open'), () => chrome.tabs.create({ url: entry.url })),
+    createActionButton(chrome.i18n.getMessage('copy'), event => handleCopyClick(event, entry))
   );
 
   item.append(info, actions);
@@ -162,6 +177,11 @@ async function initHistory() {
     console.error('[Export Liked Music] Could not load history', error);
   }
 }
+
+for (const el of document.querySelectorAll('[data-i18n]')) {
+  el.textContent = chrome.i18n.getMessage(el.dataset.i18n);
+}
+document.documentElement.lang = chrome.i18n.getUILanguage();
 
 exportBtn.addEventListener('click', handleExportClick);
 initHistory();

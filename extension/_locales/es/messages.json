@@ -1,0 +1,121 @@
+{
+  "extName": {
+    "message": "Liked Music Exporter"
+  },
+  "extDescription": {
+    "message": "Comparte tus favoritas de YouTube Music con tu pareja, amigos o familia. Un clic y tienes un enlace a una lista pública."
+  },
+  "popupTitle": {
+    "message": "Exportar Liked Music"
+  },
+  "popupSubtitle": {
+    "message": "Comparte tus favoritas como lista pública"
+  },
+  "createPlaylist": {
+    "message": "Crear lista"
+  },
+  "creating": {
+    "message": "Creando lista..."
+  },
+  "recentExports": {
+    "message": "Exportaciones recientes"
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "¡Copiado!"
+  },
+  "failed": {
+    "message": "Error"
+  },
+  "successCopied": {
+    "message": "✓ ¡Lista creada! Enlace copiado. Redirigiendo..."
+  },
+  "successNotCopied": {
+    "message": "✓ ¡Lista creada! (No se pudo copiar el enlace.) Redirigiendo..."
+  },
+  "errNoTab": {
+    "message": "Primero abre music.youtube.com en una pestaña e inicia sesión."
+  },
+  "errAttach": {
+    "message": "No se pudo conectar con la pestaña de YouTube Music ($P1$). Intenta recargar la pestaña.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errTalk": {
+    "message": "No se pudo comunicar con la pestaña de YouTube Music ($P1$). Intenta recargar la pestaña.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNoResult": {
+    "message": "La pestaña de YouTube Music no devolvió ningún resultado."
+  },
+  "errNotLoggedIn": {
+    "message": "No has iniciado sesión. Inicia sesión en music.youtube.com e inténtalo de nuevo."
+  },
+  "errNetwork": {
+    "message": "Error de red al contactar con YouTube Music: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRejected": {
+    "message": "YouTube Music rechazó la solicitud ($P1$). Recarga la pestaña y comprueba que has iniciado sesión.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApi": {
+    "message": "Error de la API de YouTube Music $P1$: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "errInvalidJson": {
+    "message": "YouTube Music devolvió una respuesta que no es JSON válido."
+  },
+  "errNoChannel": {
+    "message": "Esta cuenta de Google no tiene un canal de YouTube, necesario para las listas públicas. Crea uno en youtube.com (foto de perfil → Crear un canal) e inténtalo de nuevo."
+  },
+  "errNoPlaylist": {
+    "message": "YouTube Music no devolvió un ID de lista."
+  },
+  "errApiMessage": {
+    "message": "YouTube Music no creó la lista: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errUnexpected": {
+    "message": "Error inesperado: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRequestFailed": {
+    "message": "La solicitud falló."
+  }
+}
